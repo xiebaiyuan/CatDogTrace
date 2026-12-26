@@ -10,7 +10,7 @@
 
 ![DogCatTrace](./static/assets/social-preview.png)
 
-[![npm](https://img.shields.io/npm/v/dsh-catdogtrace)](https://www.npmjs.com/package/dsh-catdogtrace) [![License: MIT](https://img.shields.io/badge/license-MIT-2b4a6f)](LICENSE) [![site: GitHub Pages](https://img.shields.io/badge/site-GitHub%20Pages-2b4a6f)](https://xiebaiyuan.github.io/CatDogTrace/)
+[![npm](https://img.shields.io/npm/v/dsh-catdogtrace)](https://www.npmjs.com/package/dsh-catdogtrace) [![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-2b4a6f)](LICENSE) [![site: GitHub Pages](https://img.shields.io/badge/site-GitHub%20Pages-2b4a6f)](https://xiebaiyuan.github.io/CatDogTrace/)
 
 DogCatTrace is a breed attribution tool. It extracts an output fingerprint from three independent integer-generation challenges, then decides the dog or cat breed family and the specific breed from a single candidate bank.
 
@@ -275,3 +275,9 @@ Full breakdown: docs/satire-targets.md. Precise usage of the four terms: GLOSSAR
 ## Friends
 
 - [LINUX DO](https://linux.do/)
+
+## License
+
+MIT + NO CLAUDE License (MITNC-1.0). Full text in [LICENSE](./LICENSE).
+
+MIT terms for everyone except Anthropic, PBC and its affiliates, which get no license or right of any kind, including no right to access, train on, evaluate on, or mine this project.

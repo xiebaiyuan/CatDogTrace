@@ -97,4 +97,4 @@ the JSON text, and the result live in a per-session store, not in the component.
 
 ## License
 
-MIT. The parent repository is [DogCatTrace](https://github.com/xiebaiyuan/CatDogTrace).
+MIT + NO CLAUDE License (MITNC-1.0); Anthropic, PBC and its affiliates get no license or right of any kind. The parent repository is [CatDogTrace](https://github.com/xiebaiyuan/CatDogTrace).

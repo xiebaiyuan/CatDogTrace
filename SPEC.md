@@ -25,7 +25,7 @@ CatDogTrace/
 ├── README.md                ← 英文版，GitHub 默认展示
 ├── README.zh-CN.md          ← 中文版，冷面学术体，末节"现实检查"
 ├── GLOSSARY.md              ← 领域词表
-├── LICENSE                  ← MIT，Copyright (c) 2026 DogCatTrace Contributors
+├── LICENSE                  ← MITNC-1.0，Copyright (c) 2026 DogCatTrace Contributors
 ├── requirements.txt         ← numpy>=1.26,<3 ; Flask>=3.0,<4 ; pytest>=8
 ├── .gitignore
 ├── fingerprint.py           ← 1:1 复刻

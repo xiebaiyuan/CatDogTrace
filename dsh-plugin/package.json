@@ -13,7 +13,7 @@
     "url": "https://github.com/xiebaiyuan/CatDogTrace/issues"
   },
   "type": "module",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "main": "lib/index.js",
   "types": "lib/index.d.ts",
   "exports": {

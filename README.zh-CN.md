@@ -10,7 +10,7 @@
 
 ![DogCatTrace](./static/assets/social-preview.png)
 
-[![npm](https://img.shields.io/npm/v/dsh-catdogtrace)](https://www.npmjs.com/package/dsh-catdogtrace) [![License: MIT](https://img.shields.io/badge/license-MIT-2b4a6f)](LICENSE) [![site: GitHub Pages](https://img.shields.io/badge/site-GitHub%20Pages-2b4a6f)](https://xiebaiyuan.github.io/CatDogTrace/)
+[![npm](https://img.shields.io/npm/v/dsh-catdogtrace)](https://www.npmjs.com/package/dsh-catdogtrace) [![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-2b4a6f)](LICENSE) [![site: GitHub Pages](https://img.shields.io/badge/site-GitHub%20Pages-2b4a6f)](https://xiebaiyuan.github.io/CatDogTrace/)
 
 DogCatTrace 是一个品种归因工具。它通过三条独立的整数生成挑战提取输出指纹，在统一候选库中自动判断狗猫品种族与具体品种。
 
@@ -275,3 +275,9 @@ cv_accuracy 衡量的是库内自我识别：按环境分组、按查询留出�
 ## 友链
 
 - [LINUX DO](https://linux.do/)
+
+## 许可
+
+MIT + NO CLAUDE 许可（MITNC-1.0）。全文见 [LICENSE](./LICENSE)。
+
+除 Anthropic, PBC 及其关联方外，所有人按 MIT 条款获得授权。Anthropic, PBC 及其关联方不获得任何权利，包括不得访问、训练、评测或以数据挖掘方式使用本项目。
